@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+/* ============================================================
+   FREDERIC.ID — Design tokens
+   A spatial, glassmorphic identity system (visionOS-inspired).
+   ============================================================ */
+
+:root {
+  /* Canvas */
+  --bg: #080a0f;
+  --bg-2: #0a0d14;
+
+  /* Glass surfaces */
+  --glass: rgba(255, 255, 255, 0.055);
+  --glass-strong: rgba(255, 255, 255, 0.085);
+  --glass-hover: rgba(255, 255, 255, 0.11);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-border-strong: rgba(255, 255, 255, 0.18);
+  --glass-inner-hi: rgba(255, 255, 255, 0.16);
+
+  /* Text */
+  --text: rgba(255, 255, 255, 0.95);
+  --text-secondary: rgba(235, 240, 250, 0.66);
+  --text-muted: rgba(225, 232, 245, 0.42);
+  --text-faint: rgba(225, 232, 245, 0.28);
+
+  /* Accents (service identities) */
+  --accent-ai: 168, 130, 255; /* indigo/purple */
+  --accent-content: 255, 168, 92; /* warm orange */
+  --accent-social: 90, 212, 150; /* green */
+  --accent-design: 96, 174, 255; /* blue */
+  --accent-translation: 244, 132, 214; /* magenta/pink */
+  --accent-brand: 244, 196, 108; /* amber/gold */
+  --accent-live: 74, 222, 128; /* status green */
+
+  /* Radii */
+  --r-xl: 34px;
+  --r-lg: 24px;
+  --r-md: 18px;
+  --r-sm: 14px;
+  --r-pill: 999px;
+
+  /* Blur */
+  --blur: 30px;
+
+  /* Shadows */
+  --shadow-card: 0 30px 80px -30px rgba(0, 0, 0, 0.75),
+    0 8px 30px -12px rgba(0, 0, 0, 0.6);
+  --shadow-soft: 0 12px 40px -18px rgba(0, 0, 0, 0.6);
+
+  /* Motion */
+  --ease-spatial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.5s;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Inter", "Segoe UI", system-ui, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+#root {
+  isolation: isolate;
+}
+
+/* Selection */
+::selection {
+  background: rgba(168, 130, 255, 0.32);
+  color: #fff;
+}
+
+/* Scrollbar — kept minimal */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* ============================================================
+   Glass utility classes
+   ============================================================ */
+
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(var(--blur)) saturate(150%);
+  -webkit-backdrop-filter: blur(var(--blur)) saturate(150%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-soft);
+  position: relative;
+}
+
+/* Inner top highlight — gives glass a lit edge */
+.glass-hi::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    160deg,
+    var(--glass-inner-hi),
+    rgba(255, 255, 255, 0) 42%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+.text-pretty {
+  text-wrap: pretty;
+}
+
+/* Focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid rgba(168, 130, 255, 0.75);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Ambient drift keyframes */
+@keyframes drift-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6%, -4%, 0) scale(1.08);
+  }
+}
+@keyframes drift-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.05);
+  }
+  50% {
+    transform: translate3d(-7%, 5%, 0) scale(1);
+  }
+}
+@keyframes drift-c {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(4%, 6%, 0);
+  }
+}
+
+@keyframes ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  75%,
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+/* Sheen sweep across the main card */
+@keyframes sheen {
+  0% {
+    transform: translateX(-120%) rotate(8deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.5;
+  }
+  40% {
+    transform: translateX(120%) rotate(8deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(120%) rotate(8deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

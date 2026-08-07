@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://frederic.id/</loc><priority>1.0</priority></url>
+  <url><loc>https://frederic.id/about</loc><priority>0.8</priority></url>
+  <url><loc>https://frederic.id/services</loc><priority>0.8</priority></url>
+  <url><loc>https://frederic.id/services/ai-prompt-engineering</loc><priority>0.7</priority></url>
+  <url><loc>https://frederic.id/services/content-writing</loc><priority>0.7</priority></url>
+  <url><loc>https://frederic.id/services/social-media</loc><priority>0.7</priority></url>
+  <url><loc>https://frederic.id/services/design-video</loc><priority>0.7</priority></url>
+  <url><loc>https://frederic.id/services/translation</loc><priority>0.7</priority></url>
+  <url><loc>https://frederic.id/services/brand-strategy</loc><priority>0.7</priority></url>
+  <url><loc>https://frederic.id/contact</loc><priority>0.6</priority></url>
+  <url><loc>https://frederic.id/socials</loc><priority>0.6</priority></url>
+</urlset>

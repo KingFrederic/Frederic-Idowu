@@ -24,9 +24,9 @@ export function Contact({ direction }: { direction: number }) {
 
   return (
     <View direction={direction} className="pt-24 pb-16">
-      <ViewHeader eyebrow="Let’s connect" title="Reach me directly." accent="168, 130, 255" />
+      <ViewHeader eyebrow="Begin the mandate" title="Reach me directly." accent="244, 196, 108" />
       <p className="mt-3 text-pretty" style={{ fontSize: 15, lineHeight: 1.55, color: "var(--text-secondary)" }}>
-        Have a project, opportunity or idea? I’d love to hear from you.
+        Have an engagement, a mandate or an idea? Let’s talk — in English or French.
       </p>
 
       <Stagger className="mt-7 flex flex-col gap-3">
@@ -35,7 +35,7 @@ export function Contact({ direction }: { direction: number }) {
           label="Email"
           value={c.email ?? "Add your email"}
           href={c.email ? `mailto:${c.email}` : undefined}
-          accent="168, 130, 255"
+          accent="244, 196, 108"
         />
         <ContactRow
           icon={Phone}

@@ -6,7 +6,7 @@ export function buildVCard(): string {
   const lines: string[] = [
     "BEGIN:VCARD",
     "VERSION:3.0",
-    `N:Idowu;Frederic;;;`,
+    `N:Idowu;Frédéric;Oluwasola;;`,
     `FN:${profile.name}`,
     `TITLE:${profile.role}`,
   ];

@@ -17,7 +17,7 @@ import { Project } from "@/views/Project";
 import { Contact } from "@/views/Contact";
 import { Socials } from "@/views/Socials";
 
-const DEFAULT_ACCENT = "168, 130, 255";
+const DEFAULT_ACCENT = "244, 196, 108";
 
 function accentForRoute(route: Route): string {
   if (route.name === "service") {
@@ -62,14 +62,14 @@ function Shell() {
   // Keep the browser theme-color / title in sync for deep links.
   useEffect(() => {
     const titles: Record<string, string> = {
-      home: "Frederic Idowu — AI, Creative, Communication & Strategy",
-      about: "About — Frederic Idowu",
-      services: "Services — Frederic Idowu",
-      portfolio: "Portfolio — Frederic Idowu",
-      service: `${serviceById(route.name === "service" ? route.id : "")?.title ?? "Service"} — Frederic Idowu`,
-      contact: "Contact — Frederic Idowu",
-      socials: "Socials — Frederic Idowu",
-      project: "Project — Frederic Idowu",
+      home: "Frédéric Idowu — Diplomatic Bilingual Communication Specialist",
+      about: "About — Frédéric Idowu",
+      services: "Services — Frédéric Idowu",
+      portfolio: "Work — Frédéric Idowu",
+      service: `${serviceById(route.name === "service" ? route.id : "")?.title ?? "Service"} — Frédéric Idowu`,
+      contact: "Contact — Frédéric Idowu",
+      socials: "Socials — Frédéric Idowu",
+      project: "Work — Frédéric Idowu",
     };
     document.title = titles[route.name] ?? titles.home;
   }, [route]);

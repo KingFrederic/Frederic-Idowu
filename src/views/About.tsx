@@ -34,8 +34,8 @@ export function About({ direction }: { direction: number }) {
           {profile.tagline}
         </p>
         <div className="mt-3 flex flex-wrap justify-center gap-2">
-          <GlassPill>Lagos, Nigeria</GlassPill>
-          <GlassPill>Top Rated Plus · Upwork</GlassPill>
+          <GlassPill>Lagos · California</GlassPill>
+          <GlassPill>African Union · GIZ</GlassPill>
         </div>
       </div>
 

@@ -4,52 +4,65 @@
 
 export const about = {
   story: [
-    "Frederic Idowu works where language, technology and creativity meet. A final-year French student at the University of Lagos, he has spent years turning ideas into clear, compelling communication — for brands, organizations and the communities around them.",
-    "His work spans AI, content, design, social media, translation and brand strategy. He moves comfortably between English and French, between strategy and craft, and between the people who have a message and the audiences who need to hear it.",
-    "As a freelancer and consultant, he has partnered with clients across continents — earning Top Rated Plus status on Upwork and more than $13K in the process. But the throughline isn't the platform. It's a simple belief: good communication changes what's possible.",
+    "Frédéric Idowu Oluwasola works where language, diplomacy and presence meet. A bilingual communication specialist operating between Lagos, California and the wider Pan-African stage, he helps institutions and leaders sound as credible in French as they are in English.",
+    "His mandate spans French language mastery, translation and interpretation, professional event hosting, diplomatic brand systems and cross-cultural strategy. He moves fluently across five languages — English, French, Yoruba, Dioula and Pidgin — and across the cultural fault lines between anglophone ambition and the francophone market.",
+    "He has been trusted by the African Union, GIZ and federal governments across 12+ nations — from continental brand governance to national flagship programs. The throughline is simple: in the rooms where a single sentence can move a continent, the voice people hear should match the level of the room.",
   ],
   whatIDo:
-    "I help brands, organizations and people communicate clearly, create boldly and turn ideas into impact — across AI, content, design, social media, translation and brand strategy.",
+    "I help high-profile clients, Pan-African and diplomatic institutions, and English founders entering francophone Africa communicate at the highest register — through French preparation, translation and interpretation, professional event hosting, diplomatic brand systems and cross-cultural strategy.",
   beliefs: [
     {
-      title: "Clarity",
-      detail: "The clearest idea wins. I cut noise until the message is obvious.",
+      title: "Language",
+      detail: "Fluency isn't words — it's trust, etiquette and instinct.",
     },
     {
-      title: "Creativity",
-      detail: "Bold ideas earn attention. Safe ones are forgotten.",
+      title: "Diplomacy",
+      detail: "The right sentence, in the right tongue, moves a continent.",
     },
     {
-      title: "Communication",
-      detail: "Everything is a conversation — with an audience, in a language they feel.",
+      title: "Presence",
+      detail: "How you hold a room is part of the message.",
     },
     {
-      title: "Impact",
-      detail: "The point isn't output. It's outcomes people can measure.",
+      title: "Bridge-Building",
+      detail: "Where most see borders, I build the crossing.",
     },
   ],
   experience: [
     {
-      role: "Freelancer & Consultant",
-      org: "Independent — Upwork",
+      role: "Communications & Media Director",
+      org: "AfroAngle — California",
       detail:
-        "Content, design, social media, community management, translation, brand development and AI for clients worldwide.",
+        "Directing communications and media technology for a California-based African media platform; led a five-nation field expedition documenting the Ejigbo diaspora.",
+    },
+    {
+      role: "Bilingual Communication Specialist & Consultant",
+      org: "Independent — Pan-African",
+      detail:
+        "French preparation, translation & interpretation, event hosting, diplomatic brand systems and cross-cultural strategy for institutions, ministries and executives.",
+    },
+    {
+      role: "Brand & Communications Partner",
+      org: "African Union · GIZ programs",
+      detail:
+        "Visual identity direction and bilingual asset governance across programs in 12+ African nations.",
     },
     {
       role: "President",
       org: "ELISSA — University of Lagos",
       detail:
-        "Led the European Languages and Integration Studies Students Association across events, community and student advocacy.",
+        "Led the European Languages and Integration Studies Students Association across events, community and advocacy.",
     },
   ],
   education: [
     {
       title: "University of Lagos",
-      detail: "B.A. French — final year",
+      detail: "B.A. French",
     },
   ],
   certifications: [
-    "DELF / DALF B2 — French proficiency",
+    "DELF / DALF — French proficiency",
+    "TEF · TCF — French exam preparation & readiness",
     "ALX Foundation",
     "Access Bank / Udacity Tech Program",
     "Data Analytics",
@@ -57,15 +70,20 @@ export const about = {
   languages: [
     { name: "French", level: "Professional" },
     { name: "English", level: "Fluent" },
-    { name: "Spanish", level: null },
     { name: "Yoruba", level: "Native" },
     { name: "Dioula", level: null },
+    { name: "Pidgin", level: "Fluent" },
   ] as { name: string; level: string | null }[],
   recognition: [
     {
-      title: "Top Rated Plus",
-      org: "Upwork",
-      detail: "Top 3% of talent · $13K+ earned",
+      title: "Mandated & Trusted",
+      org: "African Union · GIZ",
+      detail: "Brand governance and bilingual systems across 12+ nations.",
+    },
+    {
+      title: "National Flagship",
+      org: "Fed. Ministry of Art, Culture & Creative Economy",
+      detail: "Identity for Nigeria's first federally funded national art residency.",
     },
   ],
   leadership: [

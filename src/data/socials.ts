@@ -37,7 +37,9 @@ export const socials: Social[] = [
     description: "Thought leadership, career, AI, business and ideas.",
     icon: Linkedin,
     accent: "96, 174, 255",
-    url: (env.VITE_LINKEDIN as string | undefined) ?? null,
+    url:
+      (env.VITE_LINKEDIN as string | undefined) ??
+      "https://linkedin.com/in/fredericidowu",
   },
   {
     id: "instagram",

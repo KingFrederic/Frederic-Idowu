@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://frederic.id/</loc><priority>1.0</priority></url>
-  <url><loc>https://frederic.id/about</loc><priority>0.8</priority></url>
-  <url><loc>https://frederic.id/services</loc><priority>0.8</priority></url>
-  <url><loc>https://frederic.id/services/ai-prompt-engineering</loc><priority>0.7</priority></url>
-  <url><loc>https://frederic.id/services/content-writing</loc><priority>0.7</priority></url>
-  <url><loc>https://frederic.id/services/social-media</loc><priority>0.7</priority></url>
-  <url><loc>https://frederic.id/services/design-video</loc><priority>0.7</priority></url>
-  <url><loc>https://frederic.id/services/translation</loc><priority>0.7</priority></url>
-  <url><loc>https://frederic.id/services/brand-strategy</loc><priority>0.7</priority></url>
-  <url><loc>https://frederic.id/contact</loc><priority>0.6</priority></url>
-  <url><loc>https://frederic.id/socials</loc><priority>0.6</priority></url>
+  <url><loc>https://fredericidowu.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://fredericidowu.com/about</loc><priority>0.8</priority></url>
+  <url><loc>https://fredericidowu.com/services</loc><priority>0.8</priority></url>
+  <url><loc>https://fredericidowu.com/services/french-language</loc><priority>0.7</priority></url>
+  <url><loc>https://fredericidowu.com/services/event-hosting</loc><priority>0.7</priority></url>
+  <url><loc>https://fredericidowu.com/services/diplomatic-brand</loc><priority>0.7</priority></url>
+  <url><loc>https://fredericidowu.com/services/comms-strategy</loc><priority>0.7</priority></url>
+  <url><loc>https://fredericidowu.com/services/media-direction</loc><priority>0.7</priority></url>
+  <url><loc>https://fredericidowu.com/services/speaking</loc><priority>0.7</priority></url>
+  <url><loc>https://fredericidowu.com/contact</loc><priority>0.6</priority></url>
+  <url><loc>https://fredericidowu.com/socials</loc><priority>0.6</priority></url>
 </urlset>

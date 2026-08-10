@@ -25,12 +25,12 @@
   --text-faint: rgba(225, 232, 245, 0.28);
 
   /* Accents (service identities) */
-  --accent-ai: 168, 130, 255; /* indigo/purple */
-  --accent-content: 255, 168, 92; /* warm orange */
-  --accent-social: 90, 212, 150; /* green */
-  --accent-design: 96, 174, 255; /* blue */
-  --accent-translation: 244, 132, 214; /* magenta/pink */
-  --accent-brand: 244, 196, 108; /* amber/gold */
+  --accent-french: 244, 196, 108; /* gold — flagship */
+  --accent-events: 255, 168, 92; /* warm orange — flagship */
+  --accent-brand: 244, 132, 214; /* magenta/pink */
+  --accent-strategy: 96, 174, 255; /* blue */
+  --accent-media: 168, 130, 255; /* indigo/purple */
+  --accent-speaking: 90, 212, 150; /* green */
   --accent-live: 74, 222, 128; /* status green */
 
   /* Radii */

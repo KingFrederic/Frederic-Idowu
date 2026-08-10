@@ -1,28 +1,28 @@
 import type { LucideIcon } from "lucide-react";
 import {
-  Sparkles,
-  PenLine,
-  Users,
-  Clapperboard,
   Languages,
-  Compass,
+  Mic,
+  Palette,
+  Globe,
+  Clapperboard,
+  Presentation,
 } from "lucide-react";
 
 export type ServiceId =
-  | "ai-prompt-engineering"
-  | "content-writing"
-  | "social-media"
-  | "design-video"
-  | "translation"
-  | "brand-strategy";
+  | "french-language"
+  | "event-hosting"
+  | "diplomatic-brand"
+  | "comms-strategy"
+  | "media-direction"
+  | "speaking";
 
 export type AccentKey =
-  | "ai"
-  | "content"
-  | "social"
-  | "design"
-  | "translation"
-  | "brand";
+  | "french"
+  | "events"
+  | "brand"
+  | "strategy"
+  | "media"
+  | "speaking";
 
 export type ProcessStep = { label: string; detail: string };
 
@@ -44,166 +44,161 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    id: "ai-prompt-engineering",
-    title: "AI Prompt Engineering",
-    shortTitle: "AI",
-    category: "Artificial Intelligence",
-    descriptor: "Designing intelligent prompts, workflows and AI systems.",
+    id: "french-language",
+    title: "French Language Mastery",
+    shortTitle: "French",
+    category: "Flagship · Phare",
+    descriptor:
+      "High-intensity French, elite tutorials, translation & interpretation.",
     positioning:
-      "I design prompts, systems and AI workflows that turn ideas into useful outcomes.",
-    accent: "ai",
-    icon: Sparkles,
-    capabilities: [
-      "Prompt Strategy & Architecture",
-      "AI Workflow Design",
-      "Custom GPTs & AI Assistants",
-      "AI Content Systems",
-      "AI Automation",
-      "Training & Consultation",
-    ],
-    process: [
-      { label: "Understand", detail: "Map the goal, context and constraints." },
-      { label: "Design", detail: "Shape the prompt strategy and structure." },
-      { label: "Build", detail: "Assemble the system, assistant or workflow." },
-      { label: "Optimize", detail: "Test, refine and harden for real use." },
-    ],
-    cta: "Have an AI project in mind?",
-  },
-  {
-    id: "content-writing",
-    title: "Content Writing & Copywriting",
-    shortTitle: "Content",
-    category: "Words that move people",
-    descriptor: "Creating content that informs, engages and moves people to action.",
-    positioning:
-      "I craft clear, compelling and conversion-focused content that informs, engages and drives action.",
-    accent: "content",
-    icon: PenLine,
-    capabilities: [
-      "Blog Posts & Articles",
-      "Website Copy",
-      "Landing Page Copy",
-      "SEO Content",
-      "Email Sequences",
-      "Brand Storytelling",
-      "LinkedIn Thought Leadership",
-      "Social Content",
-    ],
-    process: [
-      { label: "Understand", detail: "Learn the audience, voice and intent." },
-      { label: "Outline", detail: "Structure the narrative and key messages." },
-      { label: "Write", detail: "Draft with clarity, rhythm and purpose." },
-      { label: "Refine", detail: "Edit for impact, flow and conversion." },
-    ],
-    cta: "Need words that work?",
-  },
-  {
-    id: "social-media",
-    title: "Social Media & Community Management",
-    shortTitle: "Social",
-    category: "Audience & community",
-    descriptor: "Building audiences, communities and meaningful digital experiences.",
-    positioning:
-      "I help brands build communities, create meaningful content and turn attention into lasting audience relationships.",
-    accent: "social",
-    icon: Users,
-    capabilities: [
-      "Social Media Strategy",
-      "Content Planning",
-      "Content Creation",
-      "Community Management",
-      "Audience Growth",
-      "Analytics",
-      "Campaign Strategy",
-    ],
-    process: [
-      { label: "Understand", detail: "Define the audience and the goal." },
-      { label: "Plan", detail: "Build the strategy and content calendar." },
-      { label: "Create", detail: "Produce and publish with consistency." },
-      { label: "Grow", detail: "Engage, measure and compound the community." },
-    ],
-    cta: "Ready to grow your community?",
-  },
-  {
-    id: "design-video",
-    title: "Graphic Design & Video Editing",
-    shortTitle: "Design",
-    category: "Visual storytelling",
-    descriptor: "Turning ideas into compelling visual stories.",
-    positioning:
-      "I turn ideas into compelling visual stories — from brand assets to short-form video that stops the scroll.",
-    accent: "design",
-    icon: Clapperboard,
-    capabilities: [
-      "Social Media Design",
-      "Brand Assets",
-      "Presentation Design",
-      "LinkedIn Graphics",
-      "Short-form Video",
-      "Promotional Video",
-      "Visual Storytelling",
-    ],
-    process: [
-      { label: "Understand", detail: "Clarify the message and the medium." },
-      { label: "Concept", detail: "Explore directions and visual language." },
-      { label: "Produce", detail: "Design and edit to a polished finish." },
-      { label: "Deliver", detail: "Ship assets sized for every platform." },
-    ],
-    cta: "Have a visual to bring to life?",
-  },
-  {
-    id: "translation",
-    title: "French ↔ English Translation",
-    shortTitle: "Translation",
-    category: "Across languages & cultures",
-    descriptor: "Making communication clear across languages and cultures.",
-    positioning:
-      "Clear, natural and context-aware communication across French and English.",
-    accent: "translation",
+      "From immigration-track fluency to boardroom French for public figures — plus conference-grade translation and interpretation across English and French.",
+    accent: "french",
     icon: Languages,
     capabilities: [
-      "Document Translation",
-      "Localization",
-      "Transcription",
-      "Subtitling",
-      "Content Translation",
-      "Business Communication",
+      "High-Intensity French Preparation (TEF · TCF · DELF)",
+      "Immigration, Travel & Relocation Tracks",
+      "Special High-Profile French Tutorials",
+      "Executive & Public-Figure Coaching",
+      "Conference & Ministerial Interpreting",
+      "Contractual & Live-Event Translation",
     ],
     process: [
-      { label: "Understand", detail: "Read for meaning, tone and context." },
-      { label: "Translate", detail: "Render it naturally in the target language." },
-      { label: "Localize", detail: "Adapt for culture, nuance and audience." },
-      { label: "Review", detail: "Proof for accuracy and fluency." },
+      { label: "Assess", detail: "Map your level, target and deadline." },
+      { label: "Immerse", detail: "Build a bespoke, high-intensity plan." },
+      { label: "Drill", detail: "Practice under real exam and room conditions." },
+      { label: "Certify", detail: "Walk in ready — for the exam or the room." },
     ],
-    cta: "Need to be understood in both languages?",
+    cta: "Ready to command French?",
   },
   {
-    id: "brand-strategy",
-    title: "Brand Development & Strategy",
-    shortTitle: "Brand",
-    category: "Meaning & positioning",
+    id: "event-hosting",
+    title: "Professional Event Hosting",
+    shortTitle: "Hosting",
+    category: "Flagship · Phare",
     descriptor:
-      "Helping brands clarify who they are, what they stand for and why people should care.",
+      "Bilingual MC, moderation and run-of-show for high-level events.",
     positioning:
-      "I help people and organizations clarify what they stand for, communicate it consistently and build brands people remember.",
-    accent: "brand",
-    icon: Compass,
+      "Diplomatic galas, continental forums and ministerial roundtables — hosted, moderated and directed in flawless English and French.",
+    accent: "events",
+    icon: Mic,
     capabilities: [
-      "Brand Strategy",
-      "Positioning",
-      "Messaging",
-      "Brand Identity",
-      "Content Strategy",
-      "Audience Strategy",
-      "Creative Direction",
+      "Bilingual Master of Ceremonies",
+      "Diplomatic Galas, Summits & Salons",
+      "Panel & Plenary Moderation",
+      "Ministerial & Investor Convenings",
+      "Run-of-Show Direction",
+      "Protocol, Cue & Talent Management (EN/FR)",
     ],
     process: [
-      { label: "Discover", detail: "Understand the people and the purpose." },
-      { label: "Define", detail: "Clarify positioning and core messaging." },
-      { label: "Design", detail: "Shape a consistent identity system." },
-      { label: "Direct", detail: "Guide how the brand shows up everywhere." },
+      { label: "Brief", detail: "Understand the room, protocol and objective." },
+      { label: "Script", detail: "Craft the run-of-show and bilingual flow." },
+      { label: "Rehearse", detail: "Align talent, cues and timing." },
+      { label: "Preside", detail: "Hold the room with presence and precision." },
     ],
-    cta: "Ready to clarify your brand?",
+    cta: "Have an event to preside over?",
+  },
+  {
+    id: "diplomatic-brand",
+    title: "Diplomatic Brand & Visual Systems",
+    shortTitle: "Brand",
+    category: "Institutional Identity",
+    descriptor: "Identity governance for institutions, ministries and programs.",
+    positioning:
+      "Brand systems and visual governance where institutional credibility is the entire product — built for ministries, unions and pan-African programs.",
+    accent: "brand",
+    icon: Palette,
+    capabilities: [
+      "Institutional Brand Systems",
+      "Bilingual Asset Governance",
+      "Visual Identity & Guidelines",
+      "Ministerial & Program Branding",
+      "Multilingual Design Standards",
+      "Continental Consistency at Scale",
+    ],
+    process: [
+      { label: "Discover", detail: "Understand the mandate and its stakeholders." },
+      { label: "Define", detail: "Set the identity and governance rules." },
+      { label: "System", detail: "Build assets, standards and templates." },
+      { label: "Govern", detail: "Keep the brand consistent across nations." },
+    ],
+    cta: "Ready to govern your identity?",
+  },
+  {
+    id: "comms-strategy",
+    title: "Cross-Cultural Comms Strategy",
+    shortTitle: "Strategy",
+    category: "Market Entry",
+    descriptor: "Anglophone-to-francophone market entry and messaging.",
+    positioning:
+      "For English founders and organizations crossing into francophone Africa — I translate more than language: instinct, etiquette and trust.",
+    accent: "strategy",
+    icon: Globe,
+    capabilities: [
+      "Anglophone → Francophone Market Entry",
+      "Cross-Cultural Messaging",
+      "Localization Strategy",
+      "Stakeholder & Government Relations",
+      "Etiquette & Protocol Advisory",
+      "Go-to-Market Communications",
+    ],
+    process: [
+      { label: "Map", detail: "Read the market, culture and stakeholders." },
+      { label: "Position", detail: "Shape the message for francophone ears." },
+      { label: "Localize", detail: "Adapt tone, etiquette and channels." },
+      { label: "Launch", detail: "Enter with credibility and trust." },
+    ],
+    cta: "Entering francophone Africa?",
+  },
+  {
+    id: "media-direction",
+    title: "Media & Documentary Direction",
+    shortTitle: "Media",
+    category: "Storytelling",
+    descriptor: "Field expeditions and continental storytelling.",
+    positioning:
+      "Directing communications and documentary media — from cross-border field expeditions to continental storytelling that carries weight.",
+    accent: "media",
+    icon: Clapperboard,
+    capabilities: [
+      "Documentary Direction",
+      "Field Expedition Leadership",
+      "Communications & Media Technology",
+      "Continental Storytelling",
+      "Cross-Border Production",
+      "Narrative & Editorial Strategy",
+    ],
+    process: [
+      { label: "Frame", detail: "Define the story and its stakes." },
+      { label: "Plan", detail: "Scout, schedule and assemble the crew." },
+      { label: "Capture", detail: "Direct the shoot across borders." },
+      { label: "Craft", detail: "Edit into a film that moves people." },
+    ],
+    cta: "Have a story to tell?",
+  },
+  {
+    id: "speaking",
+    title: "Keynote & Speaking",
+    shortTitle: "Speaking",
+    category: "Stage & Forum",
+    descriptor: "Continental summits and high-level forums.",
+    positioning:
+      "Keynotes and talks for continental summits and high-level forums — on language, diplomacy and building bridges across Africa's borders.",
+    accent: "speaking",
+    icon: Presentation,
+    capabilities: [
+      "Keynote Addresses",
+      "Continental Summits & Forums",
+      "Panels & Fireside Conversations",
+      "Bilingual Delivery (EN/FR)",
+      "Language, Diplomacy & Pan-African Bridge-Building",
+    ],
+    process: [
+      { label: "Align", detail: "Understand the audience and the theme." },
+      { label: "Shape", detail: "Build the narrative and key ideas." },
+      { label: "Rehearse", detail: "Refine delivery and timing." },
+      { label: "Deliver", detail: "Take the stage — in English or French." },
+    ],
+    cta: "Looking for a speaker?",
   },
 ];
 
